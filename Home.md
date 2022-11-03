@@ -7,6 +7,7 @@ GitHub is a web-based Git version control repository hosting service. It offers 
 2.	Navigate to the GitHub Homepage ( https://github.com/ ). 
 
 3.	Click on the Sign Up button on the top right corner of the homepage. This directs you to Create Your Account Page. 
+<img src="https://github.com/ShrutiP02/GitHub-signup/blob/main/githubweb.png" width=500 />
  
 4.	Enter your email Id. Once correct email id is entered, the create a password button displays. 
 
@@ -25,6 +26,15 @@ GitHub is a web-based Git version control repository hosting service. It offers 
         Tip- Carefully read the instruction to solve since instruction vary by puzzle. Some ad blockers, prevent GitHub's verification puzzle from 
         appearing. For best results, disable your web browser's ad blocker when signing up for GitHub.
 
+9.	On successful verification it directs to a Create account page. Click on create account.  
+
+10.	Open your email account to receive the launch code. 
+
+
+11.	Select your preference on specific features you are interested in for GitHub Plan. Then click on Continue. In case you decide not to choose from the given options, click on skip personalisation present at the bottom.  
+
+
+12.	The page shows initialising dashboard. You are now ready to start your first project on GitHub.
 
 
 
