@@ -8,5 +8,23 @@ GitHub is a web-based Git version control repository hosting service. It offers 
 
 3.	Click on the Sign Up button on the top right corner of the homepage. This directs you to Create Your Account Page. 
  
+4.	Enter your email Id. Once correct email id is entered, the create a password button displays. 
+
+5.	Create a password with at least 8 characters and a minimum of one number and lowercase letter. 
+
+6.	Create a username for your GitHub account. You can see a green tick on the left-hand side on entering the correct credentials.  
+
+7.	The page then asks you to decide on receiving product updates via email notification. Depending on your decision, type y for receiving 
+        notification and n for a no. Click on continue. 
+
+        Note- Carefully review the Terms of Service and the Privacy Statement from the links given at the bottom of the page before proceeding. 
+        Continuing past the next step confirms that you agree to both documents.
+
+8.	To complete the verification process successfully finish the Puzzle that appears on your screen. 
+        
+        Tip- Carefully read the instruction to solve since instruction vary by puzzle. Some ad blockers, prevent GitHub's verification puzzle from 
+        appearing. For best results, disable your web browser's ad blocker when signing up for GitHub.
+
+
 
 
