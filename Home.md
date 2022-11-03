@@ -25,6 +25,7 @@ GitHub is a web-based Git version control repository hosting service. It offers 
         
         Tip- Carefully read the instruction to solve since instruction vary by puzzle. Some ad blockers, prevent GitHub's verification puzzle from 
         appearing. For best results, disable your web browser's ad blocker when signing up for GitHub.
+<img src="https://github.com/ShrutiP02/GitHub-signup/blob/main/Screenshot%202022-10-21%20102636.png" width=500 />
 
 9.	On successful verification it directs to a Create account page. Click on create account.  
 
